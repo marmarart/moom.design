@@ -1,0 +1,36 @@
+# moom.design
+
+> moom.design is an independent design practice. Identities, websites and motion, made with unusual care for people who notice the details. Run by one designer, Vladimir Marinovic Martini, in Slavonski Brod, Croatia, working with clients in Croatia and worldwide, in English and Croatian.
+
+Vladimir has an art education and started as an illustrator, moved into motion design and then product design. The site is written in first person because moom.design is one person, not an agency team. Contact: https://moom.design/contact.html
+
+## Services
+
+- [Services overview](https://moom.design/services.html): Brand identity, web design and motion design.
+- [Brand identity design](https://moom.design/brand-identity.html): Logo, color, typography and brand guidelines for founders and small businesses. Identity projects quoted after a call. Editable brand kit sprint from EUR 650; brand kit add-on to an identity project from EUR 350.
+- [Web design and development](https://moom.design/web-design.html): Fast marketing websites and landing pages, designed and built in-house. Full websites quoted after a call. Fast Landing Page from EUR 790 (from EUR 990 with 3 ad stills), 2 to 4 business days.
+- [Launch Motion Sprint](https://moom.design/launch-motion.html): Fixed-price launch motion package for apps and SaaS. Launch Pack EUR 690 (5 business days), Full Launch Kit EUR 1,390 (8 to 10 business days), delivered in Lottie, Rive, WebM and MP4.
+- [Motion design](https://moom.design/motion-design.html): Logo animation, UI and product motion, explainers and social video, all made by Vladimir personally. Logo animation from EUR 350, hero animation from EUR 450, explainer from EUR 1,200.
+- [AI Search Visibility Audit](https://moom.design/services.html#ai-audit): Checks whether ChatGPT, Claude, Perplexity, Gemini and Meta AI can find and cite a brand, then fixes the gaps. Essential from EUR 450 (5 business days), Full from EUR 850 (7 to 10 business days).
+- [De-slop Design Audit](https://moom.design/services.html#deslop): Senior design audit of AI-built sites. Compact from EUR 550 (5 to 7 business days), Plus from EUR 950 (10 business days).
+- [Monthly AI Search Monitoring](https://moom.design/services.html#monitoring): Monthly re-test of AI search prompts with a short report. From EUR 190 per month.
+
+All prices are starting prices in EUR, net of VAT, the same for every client. Full price list: https://moom.design/services.html#prices
+
+## Case studies
+
+- [Kvadradar](https://moom.design/kvadradar.html): Web design and development for a live Croatian property data product (kvadradar.com).
+- [Illusion](https://moom.design/illusion.html): UX/UI and landing page for a vector design app for Linux and Android (live beta).
+- [PianoBit](https://moom.design/pianobit.html): Web design for an Android piano learning app (pianobit.app, live on Google Play).
+- [Aurora](https://moom.design/case-study.html): Identity, web and packaging for a sleep-tech brand (concept project, fictional client).
+- [Fable & Co](https://moom.design/fable.html): Identity, print and merch for an illustration print studio (concept project, fictional client).
+- [Northline](https://moom.design/northline.html): Product design, identity and motion for a focus app (concept project, fictional client).
+
+## About and contact
+
+- [About](https://moom.design/about.html): Who I am and how I work.
+- [Contact](https://moom.design/contact.html): Get in touch. Based in Slavonski Brod, Croatia.
+
+## Optional
+
+- [Monthly plans](https://moom.design/index.html#pricing): Subscription-style design retainers: Starter EUR 990, Growth EUR 1,890, Studio Partner EUR 3,490 per month.

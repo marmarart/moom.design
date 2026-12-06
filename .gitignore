@@ -1,0 +1,13 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.sql
+*.log
+error_log
+public_html/.well-known/
+public_html/BingSiteAuth.xml
+public_html/bitblock/
+_submissions/

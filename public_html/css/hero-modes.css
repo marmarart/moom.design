@@ -1,0 +1,38 @@
+/* Hero color modes (default Sunrise). */
+.hero { --hm-bg:#FAF5ED; --hm-accent:#A3166E; --hm-text:#24212E; --hm-glow:none;
+  background:var(--hm-bg); color:var(--hm-text); isolation:isolate; transition:background-color .6s ease, color .6s ease; }
+.hero .hero-glow-a, .hero .hero-glow-b { display:none; }
+.hero .hero-bg { background:var(--hm-glow); }
+.hero .hero-title, .hero .hero-sub { text-shadow:0 0 18px var(--hm-bg), 0 0 6px var(--hm-bg); }
+.hero .hero-sub { opacity:.85; }
+.hero .rotator-word { color:var(--hm-accent) !important; }
+.hero .btn--ghost-light { color:var(--hm-text); border-color:color-mix(in srgb, var(--hm-text) 45%, transparent); }
+.hero .btn--ghost-light:hover { background:color-mix(in srgb, var(--hm-text) 8%, transparent); }
+.hero .reel-chip { color:var(--hm-text); border-color:color-mix(in srgb, var(--hm-text) 25%, transparent); background:color-mix(in srgb, var(--hm-bg) 70%, transparent); }
+.hero[data-hero-mode="night"] { --hm-text:#FCFDFE; }
+
+.hero-modes { position:absolute; left:50%; bottom:22px; transform:translateX(-50%); z-index:3; display:flex; align-items:center; gap:2px;
+  padding:4px; border-radius:999px; background:color-mix(in srgb, var(--hm-bg) 78%, transparent);
+  border:1px solid color-mix(in srgb, var(--hm-text) 14%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); white-space:nowrap; }
+.hero-modes button { display:flex; align-items:center; gap:6px; border:0; background:transparent; color:var(--hm-text);
+  font:500 12px/1 var(--body-font, sans-serif); padding:7px 10px 7px 7px; border-radius:999px; cursor:pointer; min-height:32px; }
+.hero-modes button:focus-visible { outline:2px solid var(--hm-accent); outline-offset:2px; }
+.hm-toggle { opacity:1; }
+.hm-chev { transition:transform .35s ease; opacity:.7; }
+.hero-modes.is-open .hm-chev { transform:rotate(180deg); }
+.hm-options { display:flex; gap:2px; max-width:0; opacity:0; overflow:hidden; visibility:hidden;
+  transition:max-width .45s cubic-bezier(.2,.8,.2,1), opacity .3s ease, visibility 0s linear .45s; }
+.hero-modes.is-open .hm-options { max-width:640px; opacity:1; visibility:visible; transition:max-width .45s cubic-bezier(.2,.8,.2,1), opacity .3s ease .08s, visibility 0s; }
+.hm-options button { opacity:.75; }
+.hm-options button:hover { opacity:1; }
+.hm-options button[aria-pressed="true"] { opacity:1; background:color-mix(in srgb, var(--hm-text) 12%, transparent); }
+.hm-dot { width:14px; height:14px; border-radius:50%; flex:none; box-shadow:inset 0 0 0 1px rgba(0,0,0,.12); }
+@media (max-width: 900px) {
+  .hero-modes { bottom:14px; }
+  .hm-options .hm-label { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .hm-options button { padding:9px; min-width:36px; min-height:36px; justify-content:center; }
+  .hm-toggle { min-height:36px; }
+  .hm-options button[aria-pressed="true"] .hm-dot { box-shadow:0 0 0 2px var(--hm-bg), 0 0 0 3.5px var(--hm-text); }
+}
+@media (max-width: 360px) { .hm-current-label { display:none; } }
+@media (prefers-reduced-motion: reduce) { .hm-options, .hm-chev, .hero { transition:none !important; } }
