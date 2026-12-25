@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>oo.design® — Independent Web Design Studio</title>
+<meta name="description" content="oo.design is a one-person web design studio crafting bold, memorable websites, brands and digital experiences. Two letters. Infinite impressions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0d'/%3E%3Ccircle cx='22' cy='32' r='11' fill='none' stroke='%23c8f542' stroke-width='6'/%3E%3Ccircle cx='44' cy='32' r='11' fill='none' stroke='%23f2efe8' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="logo" data-hover>oo<span class="logo-dot">.</span>design<sup>®</sup></a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#work" data-hover>Work</a>
+      <a href="#services" data-hover>Services</a>
+      <a href="#about" data-hover>About</a>
+      <a href="#contact" data-hover>Contact</a>
+    </nav>
+    <div class="header-right">
+      <span class="status-pill"><span class="status-dot"></span>Available for projects</span>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" data-hover>
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#work" data-hover><em>01</em>Work</a>
+    <a href="#services" data-hover><em>02</em>Services</a>
+    <a href="#about" data-hover><em>03</em>About</a>
+    <a href="#contact" data-hover><em>04</em>Contact</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a href="mailto:hello@oo.design" data-hover>hello@oo.design</a>
+    <p>Two letters. Infinite impressions.</p>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="hero-oo" id="heroOo">oo</span>
+    </div>
+    <div class="container hero-inner">
+      <p class="eyebrow reveal">Independent web design studio — est. 2019</p>
+      <h1 class="hero-title">
+        <span class="line reveal">Design that goes</span>
+        <span class="line reveal"><em>full circle</em><span class="accent">.</span></span>
+      </h1>
+      <div class="hero-foot">
+        <p class="hero-sub reveal">oo.design is a one-person studio crafting bold websites, brands and digital experiences for people with something to say.</p>
+        <div class="hero-cta reveal">
+          <a href="#work" class="btn btn-solid" data-hover>See the work <span class="btn-arrow">↓</span></a>
+          <a href="#contact" class="btn btn-ghost" data-hover>Start a project</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true"><span></span>Scroll</div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Web Design</span><i>✦</i><span>Brand Identity</span><i>✦</i><span>Development</span><i>✦</i><span>E-Commerce</span><i>✦</i><span>Motion</span><i>✦</i><span>Art Direction</span><i>✦</i>
+      <span>Web Design</span><i>✦</i><span>Brand Identity</span><i>✦</i><span>Development</span><i>✦</i><span>E-Commerce</span><i>✦</i><span>Motion</span><i>✦</i><span>Art Direction</span><i>✦</i>
+    </div>
+  </div>
+
+  <section class="work section" id="work">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects with a <em>point of view</em></h2>
+        <p class="section-note">2019 — 2025</p>
+      </div>
+      <div class="work-grid">
+        <a href="#contact" class="work-card reveal" data-hover>
+          <div class="work-art art-a"><span class="work-art-big">01</span></div>
+          <div class="work-meta">
+            <div><h3>Norda Studio</h3><p>Architecture portfolio</p></div>
+            <div class="work-tags"><span>Web design</span><span>Dev</span><span class="year">2025</span></div>
+          </div>
+        </a>
+        <a href="#contact" class="work-card reveal" data-hover>
+          <div class="work-art art-b"><span class="work-art-big">02</span></div>
+          <div class="work-meta">
+            <div><h3>Kilo Coffee</h3><p>E-commerce experience</p></div>
+            <div class="work-tags"><span>E-commerce</span><span>Branding</span><span class="year">2024</span></div>
+          </div>
+        </a>
+        <a href="#contact" class="work-card reveal" data-hover>
+          <div class="work-art art-c"><span class="work-art-big">03</span></div>
+          <div class="work-meta">
+            <div><h3>Pulse Festival</h3><p>Music festival identity</p></div>
+            <div class="work-tags"><span>Identity</span><span>Motion</span><span class="year">2024</span></div>
+          </div>
+        </a>
+        <a href="#contact" class="work-card reveal" data-hover>
+          <div class="work-art art-d"><span class="work-art-big">04</span></div>
+          <div class="work-meta">
+            <div><h3>Atlas Finance</h3><p>Fintech product site</p></div>
+            <div class="work-tags"><span>Web design</span><span>UI/UX</span><span class="year">2023</span></div>
+          </div>
+        </a>
+        <a href="#contact" class="work-card reveal" data-hover>
+          <div class="work-art art-e"><span class="work-art-big">05</span></div>
+          <div class="work-meta">
+            <div><h3>Mono Records</h3><p>Label &amp; store</p></div>
+            <div class="work-tags"><span>Branding</span><span>Dev</span><span class="year">2023</span></div>
+          </div>
+        </a>
+        <a href="#contact" class="work-card reveal" data-hover>
+          <div class="work-art art-f"><span class="work-art-big">06</span></div>
+          <div class="work-meta">
+            <div><h3>Fieldnote</h3><p>Editorial platform</p></div>
+            <div class="work-tags"><span>Editorial</span><span>Web design</span><span class="year">2022</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Services</p>
+        <h2>What I <em>do</em></h2>
+        <p class="section-note">From first sketch to launch day</p>
+      </div>
+      <div class="accordion">
+        <div class="acc-item reveal">
+          <button class="acc-head" aria-expanded="false" data-hover>
+            <span class="acc-num">01</span>
+            <span class="acc-title">Web Design</span>
+            <span class="acc-icon"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-body">
+            <p>Custom, conversion-minded websites designed from scratch — no templates. Art direction, layout systems, typography and interaction, all tuned to your brand.</p>
+            <ul><li>UX &amp; wireframes</li><li>UI design</li><li>Design systems</li><li>Prototyping</li></ul>
+          </div></div>
+        </div>
+        <div class="acc-item reveal">
+          <button class="acc-head" aria-expanded="false" data-hover>
+            <span class="acc-num">02</span>
+            <span class="acc-title">Development</span>
+            <span class="acc-icon"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-body">
+            <p>Hand-coded, fast and accessible front-ends. Semantic HTML, buttery animations and performance budgets that keep your site quick on any device.</p>
+            <ul><li>HTML / CSS / JS</li><li>CMS integration</li><li>Performance</li><li>SEO basics</li></ul>
+          </div></div>
+        </div>
+        <div class="acc-item reveal">
+          <button class="acc-head" aria-expanded="false" data-hover>
+            <span class="acc-num">03</span>
+            <span class="acc-title">Brand Identity</span>
+            <span class="acc-icon"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-body">
+            <p>Logos, color, type and voice — a compact identity system that works everywhere from a favicon to a billboard.</p>
+            <ul><li>Logo &amp; marks</li><li>Guidelines</li><li>Stationery</li><li>Social kits</li></ul>
+          </div></div>
+        </div>
+        <div class="acc-item reveal">
+          <button class="acc-head" aria-expanded="false" data-hover>
+            <span class="acc-num">04</span>
+            <span class="acc-title">Motion &amp; 3D</span>
+            <span class="acc-icon"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-body">
+            <p>Micro-interactions, scroll scenes and lightweight 3D that give your site a pulse without weighing it down.</p>
+            <ul><li>Micro-interactions</li><li>Scroll animation</li><li>WebGL touches</li><li>Lottie</li></ul>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-portrait reveal" aria-hidden="true">
+        <div class="portrait-art"><span>oo</span></div>
+        <p class="portrait-cap">The studio is one desk, two monitors, one very opinionated designer.</p>
+      </div>
+      <div class="about-text">
+        <div class="section-head left reveal">
+          <p class="eyebrow">About</p>
+          <h2>Hi, I'm the <em>oo</em> behind oo.design</h2>
+        </div>
+        <p class="reveal">I've spent the last six-plus years designing and building websites for startups, studios and stubborn independents. I believe good design is equal parts instinct and system — bold on the surface, rigorous underneath.</p>
+        <p class="reveal">Working solo means you talk directly to the person making your site. No hand-offs, no telephone game. Just a small studio that cares a lot.</p>
+        <div class="stats reveal">
+          <div class="stat"><strong data-count="6">0</strong><span>Years designing</span></div>
+          <div class="stat"><strong data-count="80">0</strong><span>Projects shipped</span></div>
+          <div class="stat"><strong data-count="12">0</strong><span>Awards &amp; mentions</span></div>
+        </div>
+        <div class="clients reveal">
+          <p class="eyebrow">Selected clients</p>
+          <ul>
+            <li>Norda Studio</li><li>Kilo Coffee</li><li>Pulse Festival</li><li>Atlas Finance</li><li>Mono Records</li><li>Fieldnote</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="container">
+      <p class="eyebrow reveal">Contact</p>
+      <h2 class="contact-title reveal">Let's make something<br><em>worth circling back</em> to.</h2>
+      <a class="contact-mail reveal" href="mailto:hello@oo.design" data-hover>hello@oo.design <span>↗</span></a>
+      <div class="socials reveal">
+        <a href="#contact" data-hover>Instagram ↗</a>
+        <a href="#contact" data-hover>Dribbble ↗</a>
+        <a href="#contact" data-hover>LinkedIn ↗</a>
+        <a href="#contact" data-hover>GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year">2025</span> oo.design® — All rights reserved</p>
+    <p class="footer-time">Local time — <span id="clock">00:00:00</span></p>
+    <button class="to-top" id="toTop" data-hover>Back to top ↑</button>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
