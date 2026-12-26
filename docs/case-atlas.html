@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas Finance — case study — oo.design®</title>
+<meta name="description" content="Fintech product site — a case study by oo.design, independent web design studio.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0d'/%3E%3Ccircle cx='22' cy='32' r='11' fill='none' stroke='%23c8f542' stroke-width='6'/%3E%3Ccircle cx='44' cy='32' r='11' fill='none' stroke='%23f2efe8' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="logo" data-hover>oo<span class="logo-dot">.</span>design<sup>®</sup></a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html#work" data-hover>Work</a>
+      <a href="index.html#services" data-hover>Services</a>
+      <a href="index.html#about" data-hover>About</a>
+      <a href="index.html#contact" data-hover>Contact</a>
+    </nav>
+    <div class="header-right">
+      <span class="status-pill"><span class="status-dot"></span>Available for projects</span>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" data-hover>
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="index.html#work" data-hover><em>01</em>Work</a>
+    <a href="index.html#services" data-hover><em>02</em>Services</a>
+    <a href="index.html#about" data-hover><em>03</em>About</a>
+    <a href="index.html#contact" data-hover><em>04</em>Contact</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a href="mailto:hello@oo.design" data-hover>hello@oo.design</a>
+    <p>Two letters. Infinite impressions.</p>
+  </div>
+</div>
+
+<main>
+  <section class="container case-hero">
+    <a class="back-link" href="index.html#work" data-hover>← All work</a>
+    <p class="eyebrow reveal">Case study — 2023</p>
+    <h1 class="case-title reveal">Atlas Finance</h1>
+    <p class="case-sub reveal">Fintech product site</p>
+    <div class="case-meta reveal">
+      <div><span>Client</span>Atlas Finance</div>
+      <div><span>Role</span>Product design & front-end</div>
+      <div><span>Year</span>2023</div>
+      <div><span>Deliverables</span>Web design, UI/UX</div>
+    </div>
+    <div class="media case-hero-media art-d reveal"><span>Hero image — replace with 1600×1000</span></div>
+  </section>
+
+  <section class="container case-block">
+    <div class="case-grid">
+      <h2 class="reveal">Overview</h2>
+      <p class="reveal">A marketing site for a fintech that wanted to feel human. Plain-language product pages, interactive rate examples and a design system the internal team still uses.</p>
+    </div>
+  </section>
+
+  <section class="container case-block case-grid-2">
+    <div class="reveal">
+      <h2>The challenge</h2>
+      <p>Finance copy scared users off. Atlas needed to explain products in plain words and prove credibility without the usual stock-photo clichés.</p>
+    </div>
+    <div class="reveal">
+      <h2>The approach</h2>
+      <p>We ran message testing with real users, designed interactive calculators instead of static tables, and built a component library so marketing can ship new pages in hours.</p>
+    </div>
+  </section>
+
+  <section class="container case-block">
+    <div class="media media-tall art-a reveal"><span>Full-width image — replace with 1600×900</span></div>
+    <div class="case-gallery">
+      <div class="media art-f reveal"><span>Image — replace with 800×1000</span></div>
+      <div class="media art-b reveal"><span>Image — replace with 800×1000</span></div>
+    </div>
+  </section>
+
+  <section class="container case-block">
+    <div class="case-grid">
+      <h2 class="reveal">Results</h2>
+      <div class="case-stats reveal">
+        <div class="stat"><strong>+64%</strong><span>Signup completion</span></div>
+        <div class="stat"><strong>-38%</strong><span>Bounce rate</span></div>
+        <div class="stat"><strong>12</strong><span>Reusable components</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container case-block">
+    <a class="case-next reveal" href="case-mono.html" data-hover>
+      <span class="eyebrow">Next case</span>
+      <span class="case-next-title">Mono Records →</span>
+    </a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year">2025</span> oo.design® — All rights reserved</p>
+    <p class="footer-time">Local time — <span id="clock">00:00:00</span></p>
+    <button class="to-top" id="toTop" data-hover>Back to top ↑</button>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

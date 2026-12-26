@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norda Studio — case study — oo.design®</title>
+<meta name="description" content="Architecture portfolio — a case study by oo.design, independent web design studio.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0d'/%3E%3Ccircle cx='22' cy='32' r='11' fill='none' stroke='%23c8f542' stroke-width='6'/%3E%3Ccircle cx='44' cy='32' r='11' fill='none' stroke='%23f2efe8' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="logo" data-hover>oo<span class="logo-dot">.</span>design<sup>®</sup></a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html#work" data-hover>Work</a>
+      <a href="index.html#services" data-hover>Services</a>
+      <a href="index.html#about" data-hover>About</a>
+      <a href="index.html#contact" data-hover>Contact</a>
+    </nav>
+    <div class="header-right">
+      <span class="status-pill"><span class="status-dot"></span>Available for projects</span>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" data-hover>
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="index.html#work" data-hover><em>01</em>Work</a>
+    <a href="index.html#services" data-hover><em>02</em>Services</a>
+    <a href="index.html#about" data-hover><em>03</em>About</a>
+    <a href="index.html#contact" data-hover><em>04</em>Contact</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a href="mailto:hello@oo.design" data-hover>hello@oo.design</a>
+    <p>Two letters. Infinite impressions.</p>
+  </div>
+</div>
+
+<main>
+  <section class="container case-hero">
+    <a class="back-link" href="index.html#work" data-hover>← All work</a>
+    <p class="eyebrow reveal">Case study — 2025</p>
+    <h1 class="case-title reveal">Norda Studio</h1>
+    <p class="case-sub reveal">Architecture portfolio</p>
+    <div class="case-meta reveal">
+      <div><span>Client</span>Norda Studio</div>
+      <div><span>Role</span>Design & development</div>
+      <div><span>Year</span>2025</div>
+      <div><span>Deliverables</span>Web design, Development</div>
+    </div>
+    <div class="media case-hero-media art-a reveal"><span>Hero image — replace with 1600×1000</span></div>
+  </section>
+
+  <section class="container case-block">
+    <div class="case-grid">
+      <h2 class="reveal">Overview</h2>
+      <p class="reveal">A portfolio for a Copenhagen architecture practice that needed to feel as considered as their buildings. The site leans on generous whitespace, oversized imagery and a strict grid, letting the work speak first.</p>
+    </div>
+  </section>
+
+  <section class="container case-block case-grid-2">
+    <div class="reveal">
+      <h2>The challenge</h2>
+      <p>The old site buried projects three clicks deep and loaded slowly on mobile. The studio wanted a browsing experience that felt like walking through one of their spaces.</p>
+    </div>
+    <div class="reveal">
+      <h2>The approach</h2>
+      <p>We rebuilt the information architecture around projects instead of pages, designed a modular grid system, and hand-coded a lightweight front-end with lazy-loaded imagery.</p>
+    </div>
+  </section>
+
+  <section class="container case-block">
+    <div class="media media-tall art-b reveal"><span>Full-width image — replace with 1600×900</span></div>
+    <div class="case-gallery">
+      <div class="media art-c reveal"><span>Image — replace with 800×1000</span></div>
+      <div class="media art-d reveal"><span>Image — replace with 800×1000</span></div>
+    </div>
+  </section>
+
+  <section class="container case-block">
+    <div class="case-grid">
+      <h2 class="reveal">Results</h2>
+      <div class="case-stats reveal">
+        <div class="stat"><strong>3.2×</strong><span>More project inquiries</span></div>
+        <div class="stat"><strong>0.8s</strong><span>Largest contentful paint</span></div>
+        <div class="stat"><strong>100</strong><span>Lighthouse performance</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container case-block">
+    <a class="case-next reveal" href="case-kilo.html" data-hover>
+      <span class="eyebrow">Next case</span>
+      <span class="case-next-title">Kilo Coffee →</span>
+    </a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year">2025</span> oo.design® — All rights reserved</p>
+    <p class="footer-time">Local time — <span id="clock">00:00:00</span></p>
+    <button class="to-top" id="toTop" data-hover>Back to top ↑</button>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
